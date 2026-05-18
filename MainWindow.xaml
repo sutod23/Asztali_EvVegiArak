@@ -1,0 +1,33 @@
+﻿<Window x:Class="EvVegiArakWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EvVegiArakWPF"
+        mc:Ignorable="d"
+        Title="2024-es árak alakulása" Height="450" Width="800"
+        Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="dtgAdatok" SelectionChanged="dtgAdatok_SelectionChanged"></DataGrid>
+        <StackPanel Grid.Column="1">
+            <Label Content="Kód:"/>
+            <TextBox x:Name="tbxkod"  Margin="0,5,0,5"/>
+            <Label Content="Név:"/>
+            <TextBox x:Name="tbxnev" Margin="0,5,0,5"/>
+            <Label Content="Szeptember:"/>
+            <TextBox x:Name="tbxszeptember" Margin="0,5,0,5"/>
+            <Label Content="Október:"/>
+            <TextBox x:Name="tbxoktober" Margin="0,5,0,5"/>
+            <Label Content="November:"/>
+            <TextBox x:Name="tbxnovember" Margin="0,5,0,5"/>
+            <Label Content="December:"/>
+            <TextBox x:Name="tbxdecember" Margin="0,5,0,5"/>
+            <Button x:Name="btnfelvisz" Content="Felvitel" FontSize="20" Margin="40,30,40,15" Click="btnfelvisz_Click"/>
+            <Button x:Name="btntorol" Content="Törlés" FontSize="20" IsEnabled="False" Click="btntorol_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
